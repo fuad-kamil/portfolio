@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark light;
+  }
+  
+  body {
+    @apply bg-dark-bg text-dark-text font-jakarta antialiased transition-colors duration-300 ease-out overflow-x-hidden;
+  }
+
+  body.light {
+    @apply bg-light-bg text-light-text;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-outfit;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.08);
+  border-radius: 9999px;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+/* Custom Background Glow Blobs */
+.glow-blob {
+  filter: blur(140px);
+  opacity: 0.18;
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  will-change: transform;
+}
+.light .glow-blob {
+  opacity: 0.08;
+  filter: blur(100px);
+}
+
+/* Glassmorphism Bento Card base style */
+.bento-card {
+  @apply relative rounded-3xl p-6 border transition-all duration-300 overflow-hidden flex flex-col justify-between;
+  background: var(--card-bg, rgba(18, 18, 22, 0.5));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-color: var(--card-border, rgba(255, 255, 255, 0.06));
+}
+
+.light .bento-card {
+  background: var(--card-bg, rgba(255, 255, 255, 0.65));
+  border-color: var(--card-border, rgba(0, 0, 0, 0.05));
+}
+
+.bento-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(800px circle at var(--mouse-x, 0px) var(--mouse-y, 0px), rgba(255, 255, 255, 0.04), transparent 40%);
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+.bento-card:hover::before {
+  opacity: 1;
+}
+
+.light .bento-card::before {
+  background: radial-gradient(800px circle at var(--mouse-x, 0px) var(--mouse-y, 0px), rgba(0, 0, 0, 0.02), transparent 40%);
+}
+
+/* Screenshot Display Area */
+.screenshot-display-area {
+  @apply relative w-full h-[220px] rounded-b-xl overflow-hidden flex flex-col items-center justify-center border-t border-dashed;
+  border-color: var(--card-border, rgba(255, 255, 255, 0.08));
+}
+.light .screenshot-display-area {
+  border-color: var(--card-border, rgba(0, 0, 0, 0.06));
+}
+
+/* Interactive elements scale */
+.interactive-hover {
+  @apply transition-all duration-300 hover:scale-[1.02] hover:-translate-y-0.5 active:scale-[0.98];
+}
+
+/* Pulsing Status indicator ring */
+.status-pulse-ring {
+  @apply relative flex h-2.5 w-2.5 mr-2;
+}
+
+.status-pulse-ring::after {
+  content: '';
+  @apply absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75 animate-pulse-ring;
+}
+
+.status-pulse-ring::before {
+  content: '';
+  @apply relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500;
+}
