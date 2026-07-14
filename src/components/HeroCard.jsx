@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from 'react';
-import avatarImg from '../assets/avatar.png';
 
 export default function HeroCard() {
   const [time, setTime] = useState('');
@@ -24,18 +23,20 @@ export default function HeroCard() {
   return (
     <section className="bento-card col-span-1 md:col-span-2 group relative overflow-hidden" id="profile-card">
       <div className="flex flex-col md:flex-row md:items-center gap-6 z-10 relative">
-        {/* Avatar Container */}
+        {/* Avatar Placeholder Container */}
         <div className="relative w-24 h-24 md:w-28 md:h-28 shrink-0">
-          <img
-            src={avatarImg}
-            alt="Fuad Kamil Profile Avatar"
-            className="w-full h-full rounded-2xl object-cover border-2 border-emerald-500/30 group-hover:scale-105 transition-transform duration-500 shadow-md"
-            id="profile-avatar-img"
-          />
+          <div
+            className="w-full h-full rounded-2xl bg-gradient-to-tr from-emerald-500 to-teal-500 flex items-center justify-center border border-emerald-500/30 group-hover:scale-105 transition-all duration-500 shadow-md text-white select-none font-outfit"
+            id="profile-avatar-placeholder"
+          >
+            <span className="text-3xl md:text-4xl font-extrabold tracking-wider drop-shadow-md">
+              FK
+            </span>
+          </div>
           {/* Pulsing Emerald Dot */}
           <span 
             className="absolute bottom-1 right-1 flex h-4 w-4 rounded-full bg-emerald-500 ring-2 ring-zinc-950" 
-            title="Available for Freelance & Full-time Roles"
+            title="Available for Opportunities"
           >
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
           </span>
