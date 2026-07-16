@@ -89,10 +89,10 @@ export default function ContactForm() {
                   id="form-name"
                   value={formData.name}
                   onChange={(e) => handleInputChange('name', e.target.value)}
-                  placeholder="Your name"
+                  placeholder="Your Name"
                   className={`w-full px-4 py-2.5 rounded-xl border bg-white/5 dark:bg-zinc-950/20 text-sm font-jakarta focus:outline-none focus:ring-1 transition-all duration-300 ${errors.name
-                      ? 'border-red-500 focus:ring-red-500'
-                      : 'border-zinc-200 dark:border-zinc-800/80 focus:border-emerald-500 focus:ring-emerald-500'
+                    ? 'border-red-500 focus:ring-red-500'
+                    : 'border-zinc-200 dark:border-zinc-800/80 focus:border-emerald-500 focus:ring-emerald-500'
                     }`}
                   disabled={status === 'loading'}
                 />
@@ -115,8 +115,8 @@ export default function ContactForm() {
                   onChange={(e) => handleInputChange('email', e.target.value)}
                   placeholder="Your Email"
                   className={`w-full px-4 py-2.5 rounded-xl border bg-white/5 dark:bg-zinc-950/20 text-sm font-jakarta focus:outline-none focus:ring-1 transition-all duration-300 ${errors.email
-                      ? 'border-red-500 focus:ring-red-500'
-                      : 'border-zinc-200 dark:border-zinc-800/80 focus:border-emerald-500 focus:ring-emerald-500'
+                    ? 'border-red-500 focus:ring-red-500'
+                    : 'border-zinc-200 dark:border-zinc-800/80 focus:border-emerald-500 focus:ring-emerald-500'
                     }`}
                   disabled={status === 'loading'}
                 />
@@ -140,8 +140,8 @@ export default function ContactForm() {
                 rows="4"
                 placeholder="Your Message"
                 className={`w-full px-4 py-2.5 rounded-xl border bg-white/5 dark:bg-zinc-950/20 text-sm font-jakarta focus:outline-none focus:ring-1 transition-all duration-300 ${errors.message
-                    ? 'border-red-500 focus:ring-red-500'
-                    : 'border-zinc-200 dark:border-zinc-800/80 focus:border-emerald-500 focus:ring-emerald-500'
+                  ? 'border-red-500 focus:ring-red-500'
+                  : 'border-zinc-200 dark:border-zinc-800/80 focus:border-emerald-500 focus:ring-emerald-500'
                   }`}
                 disabled={status === 'loading'}
               />
