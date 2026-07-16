@@ -89,7 +89,7 @@ export default function ContactForm() {
                   id="form-name"
                   value={formData.name}
                   onChange={(e) => handleInputChange('name', e.target.value)}
-                  placeholder="John Doe"
+                  placeholder="your name"
                   className={`w-full px-4 py-2.5 rounded-xl border bg-white/5 dark:bg-zinc-950/20 text-sm font-jakarta focus:outline-none focus:ring-1 transition-all duration-300 ${
                     errors.name
                       ? 'border-red-500 focus:ring-red-500'
@@ -114,7 +114,7 @@ export default function ContactForm() {
                   id="form-email"
                   value={formData.email}
                   onChange={(e) => handleInputChange('email', e.target.value)}
-                  placeholder="john@example.com"
+                  placeholder="Your Email"
                   className={`w-full px-4 py-2.5 rounded-xl border bg-white/5 dark:bg-zinc-950/20 text-sm font-jakarta focus:outline-none focus:ring-1 transition-all duration-300 ${
                     errors.email
                       ? 'border-red-500 focus:ring-red-500'
@@ -140,7 +140,7 @@ export default function ContactForm() {
                 value={formData.message}
                 onChange={(e) => handleInputChange('message', e.target.value)}
                 rows="4"
-                placeholder="Let's build something awesome together..."
+                placeholder="Your Message"
                 className={`w-full px-4 py-2.5 rounded-xl border bg-white/5 dark:bg-zinc-950/20 text-sm font-jakarta focus:outline-none focus:ring-1 transition-all duration-300 ${
                   errors.message
                     ? 'border-red-500 focus:ring-red-500'
