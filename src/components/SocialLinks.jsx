@@ -65,10 +65,10 @@ export default function SocialLinks() {
             id={link.id}
             target={link.url.startsWith('http') ? '_blank' : undefined}
             rel={link.url.startsWith('http') ? 'noopener noreferrer' : undefined}
-            className={`flex flex-col justify-between p-4 rounded-2xl border border-zinc-100 dark:border-zinc-800/80 bg-zinc-50/50 dark:bg-zinc-950/20 text-zinc-600 dark:text-zinc-400 transition-all duration-300 hover:scale-[1.03] active:scale-[0.97] group cursor-pointer ${link.hoverClass}`}
+            className={`flex flex-col justify-between p-4 rounded-2xl border border-zinc-200/80 dark:border-zinc-800/80 bg-white/80 dark:bg-zinc-950/40 text-zinc-800 dark:text-zinc-300 transition-all duration-300 hover:scale-[1.03] active:scale-[0.97] group cursor-pointer shadow-xs ${link.hoverClass}`}
           >
             <div className="flex justify-between items-start w-full">
-              <div className="p-2 rounded-xl bg-zinc-100 dark:bg-zinc-900 group-hover:bg-transparent transition-colors duration-300">
+              <div className="p-2 rounded-xl bg-zinc-100 dark:bg-zinc-900 group-hover:bg-transparent text-zinc-800 dark:text-zinc-200 transition-colors duration-300">
                 {link.icon}
               </div>
               <svg
@@ -81,7 +81,7 @@ export default function SocialLinks() {
                 <path strokeLinecap="round" strokeLinejoin="round" d="M7 17L17 7M7 7h10v10" />
               </svg>
             </div>
-            <span className="text-sm font-semibold tracking-tight mt-6 block">
+            <span className="text-sm font-bold tracking-tight mt-6 block text-zinc-900 dark:text-zinc-100">
               {link.name}
             </span>
           </a>

@@ -39,7 +39,7 @@ export default function ThemeToggle() {
     <button
       onClick={toggleTheme}
       id="theme-toggle-btn"
-      className="p-3.5 rounded-full border border-dark-border dark:border-dark-border light:border-light-border bg-white/10 dark:bg-zinc-900/40 light:bg-white/70 backdrop-blur-md text-zinc-700 dark:text-zinc-300 light:text-zinc-800 transition-all duration-300 hover:scale-105 active:scale-95 shadow-sm hover:shadow-md cursor-pointer"
+      className="p-2.5 rounded-full border border-zinc-200/80 bg-zinc-100/80 text-zinc-700 hover:text-zinc-900 hover:bg-zinc-200/80 dark:border-zinc-800/80 dark:bg-zinc-800/80 dark:text-zinc-300 dark:hover:text-white dark:hover:bg-zinc-700/80 backdrop-blur-md transition-all duration-300 hover:scale-105 active:scale-95 shadow-sm cursor-pointer"
       aria-label="Toggle Theme"
     >
       {isDark ? (
