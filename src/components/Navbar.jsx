@@ -36,12 +36,14 @@ export default function Navbar() {
           
           {/* 
             "Hire Me" Button:
-            - Light mode: Deep emerald background (bg-emerald-600) with crisp white text for high contrast on light backgrounds.
-            - Dark mode: Bright emerald accent (dark:bg-emerald-500 dark:hover:bg-emerald-400 dark:text-zinc-950) for maximum legibility and vibrant contrast.
+            - Solid high-contrast background: bg-emerald-600 with white text in light mode.
+            - Proper padding: px-5 py-2 rounded-full font-semibold.
+            - Interactive feedback: hover:bg-emerald-700 shadow-sm hover:shadow-md transition-colors duration-200.
+            - Dark mode contrast: dark:bg-emerald-500 dark:hover:bg-emerald-400 dark:text-zinc-950 for vibrant contrast.
           */}
           <a
             href="#contact-section"
-            className="px-4.5 py-2 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 dark:bg-emerald-500 dark:hover:bg-emerald-400 dark:text-zinc-950 rounded-full transition-all duration-300 hover:scale-105 active:scale-95 shadow-sm hover:shadow-md cursor-pointer"
+            className="px-5 py-2 text-xs font-semibold text-white bg-emerald-600 hover:bg-emerald-700 dark:bg-emerald-500 dark:hover:bg-emerald-400 dark:text-zinc-950 rounded-full shadow-sm hover:shadow-md transition-colors duration-200 flex items-center justify-center cursor-pointer"
             id="nav-hire-btn"
           >
             Hire Me
